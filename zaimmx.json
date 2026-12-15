@@ -6,7 +6,7 @@
      "rating": 5,
      "age": "22-55",
     "percent": "0.0%%",
-	"sum_one": "hasta 55 000",
+	"sum_one": "hasta 90 000",
 		"sum_min": "hasta 1 000 руб",
  "days_info": "hasta 190 días",
  
@@ -29,18 +29,70 @@
   },
 	{
   
-     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/binixmx.png",
-      "name": "Kueski MX",
+     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/zaimoomx.png",
+      "name": "Loaney MX",
      "rating": 5,
-     "age": "18-65",
+     "age": "18-70",
     "percent": "0.0%",
-	"sum_one": "hasta 67 000",
-		"sum_min": "hasta 1 000 руб",
- "days_info": "hasta 160 días",
+	"sum_one": "hasta 85 000",
+		"sum_min": "hasta 85 000 ",
+ "days_info": "hasta 190 días",
  
 	"term_to": "160",
    
-     "url": "https://track-pdlp.com/h/1qd668860ad3170b1?subid=mx5",
+     "url": "https://track-pdlp.com/h/1qqb68860a98229aa?subid=mx5",
+       "email": "info@web-zaim.ru",
+        "address": "630091, г.Новосибирск, ул. Державина, 28, офис 302",
+        "work_time": "Funciona las 24 horas del día",
+        "license": "Certificado Nº 2/11/08/27/000326",
+   "scorost": "несколько минут",
+   "dokuments": "Pasaporte",
+   "sposob": "онлайн",
+    "nalichnie": true,
+	"nakartu": true,
+	"zafiveminut": true,
+	"kruglosutochno": true
+  },
+	{
+  
+     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/finpugmx.png",
+      "name": "Finpug MX",
+     "rating": 5,
+     "age": "18-70",
+    "percent": "0.0%",
+	"sum_one": "hasta 80 000",
+		"sum_min": "hasta 1 000 руб",
+ "days_info": "hasta 190 días",
+ 
+	"term_to": "160",
+   
+     "url": "https://track-pdlp.com/h/1r0a688d303ee60a9?subid=mx5",
+       "email": "info@web-zaim.ru",
+        "address": "630091, г.Новосибирск, ул. Державина, 28, офис 302",
+        "work_time": "Funciona las 24 horas del día",
+        "license": "Certificado Nº 2/11/08/27/000326",
+   "scorost": "несколько минут",
+   "dokuments": "Pasaporte",
+   "sposob": "онлайн",
+    "nalichnie": true,
+	"nakartu": true,
+	"zafiveminut": true,
+	"kruglosutochno": true
+  },
+	{
+  
+     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/finolomx.png",
+      "name": "Finloo MX",
+     "rating": 5,
+     "age": "18-70",
+    "percent": "0.0%",
+	"sum_one": "hasta 80 000",
+		"sum_min": "hasta 1 000 руб",
+ "days_info": "hasta 190 días",
+ 
+	"term_to": "160",
+   
+     "url": "https://track-pdlp.com/h/1rc4688609d1b24ff?subid=mx5",
        "email": "info@web-zaim.ru",
         "address": "630091, г.Новосибирск, ул. Державина, 28, офис 302",
         "work_time": "Funciona las 24 horas del día",
@@ -81,18 +133,18 @@
  },
 	{
   
-     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/finpugmx.png",
-      "name": "Finpug MX",
+     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/binixmx.png",
+      "name": "Kueski MX",
      "rating": 5,
-     "age": "18-70",
+     "age": "18-65",
     "percent": "0.0%",
-	"sum_one": "hasta 80 000",
+	"sum_one": "hasta 67 000",
 		"sum_min": "hasta 1 000 руб",
- "days_info": "hasta 190 días",
+ "days_info": "hasta 160 días",
  
 	"term_to": "160",
    
-     "url": "https://track-pdlp.com/h/1r0a688d303ee60a9?subid=mx5",
+     "url": "https://track-pdlp.com/h/1qd668860ad3170b1?subid=mx5",
        "email": "info@web-zaim.ru",
         "address": "630091, г.Новосибирск, ул. Державина, 28, офис 302",
         "work_time": "Funciona las 24 horas del día",
@@ -105,34 +157,6 @@
 	"zafiveminut": true,
 	"kruglosutochno": true
   },
-	{
-  
-     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/zaimoomx.png",
-      "name": "Loaney MX",
-     "rating": 5,
-     "age": "18-70",
-    "percent": "0.0%",
-	"sum_one": "hasta 45 000",
-		"sum_min": "hasta 1 000 руб",
- "days_info": "hasta 190 días",
- 
-	"term_to": "160",
-   
-     "url": "https://track-pdlp.com/h/1qqb68860a98229aa?subid=mx5",
-       "email": "info@web-zaim.ru",
-        "address": "630091, г.Новосибирск, ул. Державина, 28, офис 302",
-        "work_time": "Funciona las 24 horas del día",
-        "license": "Certificado Nº 2/11/08/27/000326",
-   "scorost": "несколько минут",
-   "dokuments": "Pasaporte",
-   "sposob": "онлайн",
-    "nalichnie": true,
-	"nakartu": true,
-	"zafiveminut": true,
-	"kruglosutochno": true
-  },
-	
-	
 	
 	{
   
@@ -190,7 +214,7 @@
  },
 	{
   
-     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/finmercadomx.png",
+     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/solcreditmx.png",
       "name": "Finmercado MX",
      "rating": 5,
      "age": "18-70",
@@ -201,7 +225,7 @@
  
 	"term_to": "160",
    
-     "url": "https://track-pdlp.com/h/1rc1688609e1d6839?subid=mx5",
+     "url": "https://track-pdlp.com/h/1pde6891ae79729ad?subid=mx5",
        "email": "info@web-zaim.ru",
         "address": "630091, г.Новосибирск, ул. Державина, 28, офис 302",
         "work_time": "Funciona las 24 horas del día",
@@ -265,33 +289,8 @@
 	"nakartu": true,
 	"zafiveminut": true,
 	"kruglosutochno": true
-  },
-{
-  
-     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/creditnicemx.png",
-      "name": "Finloo MX",
-     "rating": 5,
-     "age": "18-70",
-    "percent": "0.0%",
-	"sum_one": "hasta 80 000",
-		"sum_min": "hasta 1 000 руб",
- "days_info": "hasta 190 días",
- 
-	"term_to": "160",
-   
-     "url": "https://track-pdlp.com/h/1qpt68860acb2cf74?subid=mx5",
-       "email": "info@web-zaim.ru",
-        "address": "630091, г.Новосибирск, ул. Державина, 28, офис 302",
-        "work_time": "Funciona las 24 horas del día",
-        "license": "Certificado Nº 2/11/08/27/000326",
-   "scorost": "несколько минут",
-   "dokuments": "Pasaporte",
-   "sposob": "онлайн",
-    "nalichnie": true,
-	"nakartu": true,
-	"zafiveminut": true,
-	"kruglosutochno": true
   }
+
 	 
 	
      
