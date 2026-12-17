@@ -28,7 +28,7 @@
     "badge": "0% переплаты первый месяц",
     "rating": 5,
  "percent": "0%",
-    "sum_one": "от 1 000 до 30 000 руб",
+    "sum_one": "от 500 до 4 000 000 руб",
    
     "url": "https://www.raiffeisen.ru/retail/cards/debit/mir/"
   },
@@ -44,7 +44,7 @@
     "badge": "Деньги без процентов",
     "rating": 5,
  "percent": "0%",
-    "sum_one": "от 1 000 до 30 000 руб",
+    "sum_one": "от 500 до 6 000 000 руб",
    
     "url": "https://anketa.rencredit.ru/app/credit/site/?utm_referrer=https%3a%2f%2frencredit.ru%2f#anketa"
   }
